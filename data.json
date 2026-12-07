@@ -4,7 +4,7 @@
     "shortName": "Mile Hi Pickleball",
     "tagline": "The TikTok Roster",
     "season": "Summer '26",
-    "weekLabel": "Week of Nov 30 · Dec 6",
+    "weekLabel": "Week of Dec 7 · Dec 13",
     "intro": "Nine voices. One court. Every week, fresh stories from the players shaping pickleball culture in Colorado.",
     "logo": "assets/logo.png",
     "siteUrl": "https://milehicitypickleball.com",
@@ -22,71 +22,71 @@
   "thisWeek": [
     {
       "id": "trend-1",
-      "title": "aura check: court 1",
-      "tag": "AURA UNLOCKED NOW",
+      "title": "pov: you belong here now",
+      "tag": "POV HOME COURT",
       "tagColor": "aqua",
-      "startDate": "Nov 30",
-      "endDate": "Dec 6",
-      "brief": "Open on Court 1 or the navy GAME ON wall with no sound and no text for 2 seconds, holding your JOOLA paddle and looking directly at the camera. Then cut to your most confident rally or dink exchange and slow it down slightly. Add on-screen text at the end: 'aura check: passed.' No voiceover needed. Pick an energetic track, SCUBA JUKE works perfectly here. Portrait, under 15 seconds. Caption: 'aura check and court 1 did not disappoint · @milehicitypickleball.'",
+      "startDate": "Dec 7",
+      "endDate": "Dec 13",
+      "brief": "Start with your phone low, walking toward the navy GAME ON wall on Court 1 from about 10 feet away. Hold your JOOLA paddle at your side. Add on-screen text at the top: 'pov: mile hi found you first.' Cut to a 3 to 5 second clip of you rallying or dinking on Court 1 with an energetic track underneath. End with a final text card: 'you belong here.' Portrait, under 15 seconds. Caption: 'and now you can't leave · @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/aura-check-sports",
-        "https://www.tiktok.com/discover/aura-farming-tiktok"
+        "https://www.tiktok.com/discover/pov-sports-court",
+        "https://www.tiktok.com/discover/pov-found-my-people"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
       "assignedTo": ["1","2","3","4","5","6","7","8","9"],
-      "trendSource": "Front Office Sports covered the aura farming trend taking over the sports world on November 21, 2026, with top athletes and brands posting aura-check content that racked up hundreds of millions of combined views. The format is a social-proof reveal where the moment on screen is the flex. SCUBA JUKE is a confirmed trending energetic sound on Gen Z TikTok (genz.ai trend tracking, 2026). Discover links flagged, no live post URL confirmed.",
-      "hookFormat": "social proof"
+      "trendSource": "The POV format is one of TikTok's most durable organic hooks, consistently in the top formats for venue and community content per Later.com and Buffer 2026 content guides. It works because viewers step into the creator's perspective, making the court feel personal and inviting. This is a non-pickleball viral format adapted for Mile Hi. Discover links flagged, no live post URL confirmed.",
+      "hookFormat": "pov"
     },
     {
       "id": "trend-2",
-      "title": "i used to judge pickleball",
-      "tag": "WRONG ABOUT THIS",
+      "title": "whatcha say glow drop",
+      "tag": "SOUND DROP RALLY",
       "tagColor": "burnt",
-      "startDate": "Nov 30",
-      "endDate": "Dec 6",
-      "brief": "Start with a talking-head clip, eyes slightly judgy: on-screen text reads 'me one year ago: pickleball is for grandparents.' Hard cut to you rallying on Court 1 with the navy GAME ON wall behind you, JOOLA paddle mid-swing. Second text card: 'me now: genuinely cannot stop.' No voiceover needed, just the two cuts. End with you giving the camera a knowing look. Pick a beat that drops between the two clips. Portrait, under 20 seconds. Caption: 'the arc nobody warned me about · court 1 at mile hi · @milehicitypickleball.'",
+      "startDate": "Dec 7",
+      "endDate": "Dec 13",
+      "brief": "Build a 2-part clip timed to 'Whatcha Say' by Jason Derulo. Part 1: 3 seconds of you standing still on Court 1, JOOLA paddle resting on your shoulder, looking straight at the camera, text on screen: 'you thought pickleball was for grandparents.' Part 2: at the lyric drop 'ooh whatcha sayyy,' cut to your best rally or dink exchange in front of the navy GAME ON wall, text: 'ooh whatcha say.' No voiceover needed. Portrait, under 20 seconds. Caption: 'exactly · court 1 at mile hi · @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/i-was-wrong-about-sports",
-        "https://www.tiktok.com/discover/redemption-arc-tiktok-sports"
+        "https://www.tiktok.com/discover/whatcha-say-jason-derulo-trend",
+        "https://www.tiktok.com/discover/whatcha-say-sports-reveal"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
       "assignedTo": ["1","5"],
-      "trendSource": "The 'i was wrong about this' redemption arc is a durable Gen Z transformation format consistently cited in content guides (SocialBee, Later.com, PlayByPoint) as one of the highest-share formats for local sports venues with beginner audiences. It runs entirely on the before/after contrast and requires no trending sound. This is a non-pickleball viral format adapted for Mile Hi. Discover links flagged, no live post URL confirmed.",
-      "hookFormat": "transformation"
+      "trendSource": "Whatcha Say by Jason Derulo ranked number 2 on the US TikTok trending sounds chart on December 3, 2026 (tokchart.com weekly US chart). The 'ooh whatcha sayyy' lyric drop is a classic reveal beat creators use to cut from setup to payoff across fitness, sport, and lifestyle content. Discover links flagged, no live post URL confirmed.",
+      "hookFormat": "sound trend"
     },
     {
       "id": "trend-3",
-      "title": "stitch: what sport is this",
-      "tag": "STITCH US IN",
+      "title": "5 things mile hi changes",
+      "tag": "FIVE THINGS REAL",
       "tagColor": "denim",
-      "startDate": "Nov 30",
-      "endDate": "Dec 6",
-      "brief": "Find a trending TikTok asking 'what sport should I try' or 'what is everyone obsessed with right now' and stitch it. First 3 seconds: show their clip playing. Then cut directly to you on Court 1 holding your JOOLA paddle with a confident nod toward the camera. Add on-screen text: 'mile hi · 11 courts · try it once.' No voiceover, just the stitch cut. Portrait, under 20 seconds. Caption: 'the answer is always mile hi · @milehicitypickleball.' Tip: search 'what sport should i try' on TikTok and pick any video with strong engagement from this week.",
+      "startDate": "Dec 7",
+      "endDate": "Dec 13",
+      "brief": "Talking-head or text-cards format. Stand in front of Court 1 or the navy GAME ON wall, JOOLA paddle in hand the whole time. Title card first: '5 things playing at mile hi actually changed.' Then cut through 5 quick clips or text stamps, one per thing. Examples to swap for what's real for you: '1. my serve,' '2. my people,' '3. my confidence,' '4. my week,' '5. everything.' Upbeat energetic track underneath. Portrait, 20 to 30 seconds. Caption: 'the ones who get it, get it · @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/stitch-what-sport-should-i-try",
-        "https://www.tiktok.com/discover/what-sport-tiktok-recommendations"
+        "https://www.tiktok.com/discover/5-things-sport-changed-my-life",
+        "https://www.tiktok.com/discover/number-list-things-sport-changed"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
       "assignedTo": ["2","3","7"],
-      "trendSource": "The duet/stitch format is one of TikTok's highest-reach organic formats because the platform surfaces stitches to the original creator's follower base. PlayByPoint's club content guide cites stitch content as a top discovery driver for local venues. Creators should find a currently trending 'what sport' or 'beginner sport' video to stitch from this week. This is a non-pickleball viral format adapted for Mile Hi. Discover links flagged, no live post URL confirmed.",
-      "hookFormat": "duet/stitch"
+      "trendSource": "The number-plus-promise format (5 things, 7 reasons, 3 ways) is one of the highest-shareability hooks in social content, confirmed by HubSpot, Kapwing, and Later.com guides for 2026. It drives comments and friend-tags because viewers want to add their own items to the list. This is a non-pickleball viral format adapted for Mile Hi. Discover links flagged, no live post URL confirmed.",
+      "hookFormat": "number+promise"
     },
     {
       "id": "trend-4",
-      "title": "2026 changed my whole vibe",
-      "tag": "YEAR IN REVIEW",
+      "title": "grwm: court day at mile hi",
+      "tag": "COURT DAY RITUAL",
       "tagColor": "butter",
-      "startDate": "Nov 30",
-      "endDate": "Dec 6",
-      "brief": "December year-in-review montage. Pull 3 to 5 of your favorite clips from any Mile Hi session this year. Add a text card at the start: 'things that changed my life in 2026.' Then show each clip with a one-word stamp: 'community,' 'my game,' 'my people,' 'this court.' End on the navy GAME ON wall or Court 1 with the final card: 'mile hi · obviously.' Upbeat energetic track throughout, SCUBA JUKE works great here. Portrait, 20 to 30 seconds. Caption: 'adding mile hi to the 2026 changed-me list · @milehicitypickleball.'",
+      "startDate": "Dec 7",
+      "endDate": "Dec 13",
+      "brief": "Get ready with me for a court day at Mile Hi. Show each step with a quick text stamp: your JOOLA paddle packed or laid out ('the paddle'), your fit ('the fit'), arriving at Mile Hi's front entrance ('11 courts, let's go'), then walking onto Court 1 with the navy GAME ON wall in frame ('home'). Soft voiceover or just text, either works fine. End facing the camera on Court 1, text: 'court day at mile hi.' Upbeat energetic track throughout. Portrait, 20 to 35 seconds. Caption: 'the routine you didn't know you needed · @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/things-that-changed-my-life-2026",
-        "https://www.tiktok.com/discover/2026-year-in-review-tiktok"
+        "https://www.tiktok.com/discover/grwm-court-day-sport",
+        "https://www.tiktok.com/discover/get-ready-with-me-pickleball"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
       "assignedTo": ["4","6","8","9"],
-      "trendSource": "December year-in-review content is a confirmed seasonal spike format cited by Kapwing and Later.com trend guides as one of the highest-engagement formats in late Q4. The 'things that changed me' hook performs at peak shareability as viewers reflect on the year. SCUBA JUKE is a confirmed trending energetic sound on Gen Z TikTok (genz.ai, 2026). This is a non-pickleball viral format adapted for Mile Hi's court-year story. Discover links flagged, no live post URL confirmed.",
-      "hookFormat": "seasonal"
+      "trendSource": "The GRWM (Get Ready With Me) format has over 165 billion views on TikTok and expanded from beauty into fitness and sport in 2026 per Buffer and Later.com trend guides. Court-day GRWMs are an emerging hook in racquet sports, letting creators turn prep and arrival into a storytelling moment before a single point is played. This is a non-pickleball viral format adapted for Mile Hi. Discover links flagged, no live post URL confirmed.",
+      "hookFormat": "grwm"
     }
   ],
   "creators": [
@@ -780,17 +780,17 @@
     }
   ],
   "weeklyReport": {
-    "weekOf": "Nov 30 · Dec 6",
-    "generatedAt": "2026-11-30T13:08:18Z",
-    "summary": "No TikTok performance data was logged for Nov 23 to Nov 29. Drive production holds at 111 edited clips across 9 creators, flat from last week. Four new trends for Nov 30 to Dec 6 cover an aura-check social-proof format, a pickleball redemption-arc transformation, a stitch/duet discovery hook, and a December year-in-review seasonal piece.",
+    "weekOf": "Dec 7 · Dec 13",
+    "generatedAt": "2026-12-07T10:30:00Z",
+    "summary": "No TikTok performance data was logged for Nov 30 to Dec 6. Drive production holds at 111 edited clips across 9 creators, flat from last week. Four new trends for Dec 7 to Dec 13 cover a POV arrival hook, a Whatcha Say sound-drop reveal, a five-things list format, and a GRWM court-day lead-in.",
     "topVideo": null,
     "topCreator": {
       "name": "The squad",
-      "reason": "No TikTok performance data for Nov 23 to Nov 29. Drive production holds at 111 edited clips total, flat from last week."
+      "reason": "No TikTok performance data for Nov 30 to Dec 6. Drive production holds at 111 edited clips total, flat from last week."
     },
     "watchOuts": [
       "Two creators still have zero clips in their EDITED folder. If that is you, one edit this week fixes it. Film one, edit it, and drop it in your EDITED folder before Sunday.",
-      "No TikTok links have been logged for three weeks running. If you posted, ping Tricia with the link so the squad can track what is landing.",
+      "No TikTok links have been logged for four weeks running. If you posted, ping Tricia with the link so the squad can track what is landing.",
       "Drive production was flat this week with no new clips added. If that is you, one new edited clip in your folder before Sunday counts as a win."
     ],
     "production": "111 edited videos across the squad, flat from last week. Top of production at 26 clips, two creators at zero."
