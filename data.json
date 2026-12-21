@@ -4,7 +4,7 @@
     "shortName": "Mile Hi Pickleball",
     "tagline": "The TikTok Roster",
     "season": "Summer '26",
-    "weekLabel": "Week of Dec 14 · Dec 20",
+    "weekLabel": "Week of Dec 21 · Dec 27",
     "intro": "Nine voices. One court. Every week, fresh stories from the players shaping pickleball culture in Colorado.",
     "logo": "assets/logo.png",
     "siteUrl": "https://milehicitypickleball.com",
@@ -22,71 +22,93 @@
   "thisWeek": [
     {
       "id": "trend-1",
-      "title": "not housewife era, court era",
-      "tag": "COURT ERA NOW",
-      "tagColor": "aqua",
-      "startDate": "Dec 14",
-      "endDate": "Dec 20",
-      "brief": "Tate McRae's 'Housewife' is the number one trending TikTok sound the week of December 1, 2026. Stand on Court 1 facing the camera, JOOLA paddle at your side. Add text at the top: 'thought this winter was going to be quiet.' At the chorus, cut to your best rally or dink in front of the navy GAME ON wall, new text: 'mile hi had other plans.' Final text card: 'court person now.' Portrait, under 20 seconds. Caption: 'nope · @milehicitypickleball.'",
+      "title": "my court my paddle",
+      "tag": "MY COURT ERA",
+      "tagColor": "denim",
+      "startDate": "Dec 21",
+      "endDate": "Dec 27",
+      "brief": "This is the 'My Moon My Man' photo-swipe slideshow, adapted for the court. Photo 1: you holding your JOOLA paddle in front of the navy GAME ON wall, caption text starting on the left edge: 'my court'. Photo 2: your pickleball partner or a friend mid-dink on Court 1, with the caption continuing so it lines up when you swipe: 'my people'. Add one more swipe of the whole 11-court floor, final text 'mile hi'. Use the FINNEAS cover of 'My Moon My Man'. Heads up: this song is slower and tender on purpose, the soft mood is the whole format, so keep the edit gentle and cozy, not hype. Portrait, 3 to 5 photos. Caption: 'found my people @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/housewife-tate-mcrae-trend",
-        "https://www.tiktok.com/discover/housewife-sound-sport-reveal"
+        "https://www.tiktok.com/discover/my-moon-my-man-trend",
+        "https://www.tiktok.com/discover/my-moon-my-man-couple-montage"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
-      "assignedTo": ["1","2","3","4","5","6","7","8","9"],
-      "trendSource": "SocialPilot's December 2026 trending sounds list (updated weekly) placed 'Housewife' by Tate McRae at number one for December 1 to 10, 2026, with strong ongoing use across lifestyle and sport creators. Discover links used because no specific pickleball example URL was findable.",
+      "assignedTo": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "trendSource": "Virlo tracks 'My moon my man couple montage' as the most-posted trend of December 2026, with top examples around 11.5M to 15M views, set to a FINNEAS live cover of Feist's 'My Moon My Man' (Know Your Meme, The Tab, Nov 2026). Discover links used because no pickleball-specific example URL was findable.",
       "hookFormat": "sound trend"
     },
     {
       "id": "trend-2",
-      "title": "mile hi winter arc locked",
-      "tag": "LOCK IN SEASON",
+      "title": "jingle bell rock, court edition",
+      "tag": "HOLIDAY RALLY",
       "tagColor": "burnt",
-      "startDate": "Dec 14",
-      "endDate": "Dec 20",
-      "brief": "The Winter Arc is a 90-day end-of-year fitness lock-in trend sweeping TikTok in December. Adapt it for Mile Hi: open on Court 1 with text: 'starting my winter arc.' Cut through 4 to 5 quick clips of your arrival at the Mile Hi front entrance, warming up, rallying in front of the navy GAME ON wall with your JOOLA paddle. Final clip: face the camera and point at the lens, text: '11 indoor courts. no excuses. locked in.' Upbeat energetic track. Portrait, 20 to 30 seconds. Caption: 'the winter arc you didn't know you needed · @milehicitypickleball.'",
+      "startDate": "Dec 21",
+      "endDate": "Dec 27",
+      "brief": "Hook (0-3s): a quick 'wait for the drop' with a Santa hat or festive sweater on, JOOLA paddle in hand, standing on Court 1 in front of the navy GAME ON wall. On the beat drop of the 'Jingle Bell Rock' Brazilian remix, cut to your best rally, dink or celebration, then a fast montage of 3 to 4 friends doing the same in their holiday gear. End on a group wave to camera with text: 'holiday break, court break.' High energy, portrait, 15 to 20 seconds. Caption: 'cheers from mile hi @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/winter-arc-challenge",
-        "https://www.tiktok.com/discover/winter-arc-fitness-2026"
+        "https://www.tiktok.com/discover/jingle-bell-rock-brazil",
+        "https://www.tiktok.com/discover/pickleball-holiday-outfit"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
-      "assignedTo": ["1","5"],
-      "trendSource": "The Winter Arc is a 90-day end-of-year TikTok fitness challenge where creators use October through December to lock in on health goals, documented by TheManual.com as a viral December 2026 format. Mile Hi's 11 indoor courts make it a natural fit for the no-excuses-in-winter angle. Discover links used because no pickleball-specific example URL was findable.",
+      "assignedTo": [
+        "1",
+        "5"
+      ],
+      "trendSource": "SocialBee's trending songs list (updated Dec 17, 2026) features 'Jingle Bell Rock Brazil' by DJ Paul Bigata, and SocialPilot's December list also points to the #jinglebellrock hashtag for holiday content. Seasonal timing fits Christmas week. Discover links used because no specific pickleball example URL was findable.",
       "hookFormat": "seasonal"
     },
     {
       "id": "trend-3",
-      "title": "before after picklemaxx era hits",
-      "tag": "PICKLEMAXX SEASON",
-      "tagColor": "denim",
-      "startDate": "Dec 14",
-      "endDate": "Dec 20",
-      "brief": "Dictionary.com named 'maxxing' its 2026 Word of the Year, meaning going all-in on one habit. Adapt it for Mile Hi with a quick before-and-after transformation. Start with 2 to 3 seconds of yourself looking low-energy in everyday clothes, text: 'me before picklemaxing.' Cut hard to your most energetic rally or dink on Court 1 in front of the navy GAME ON wall, JOOLA paddle flying, text: 'me after picklemaxing.' End with text: 'mile hi did that.' No voiceover needed, just an energetic track. Portrait, under 15 seconds. Caption: 'picklemaxed and not looking back · @milehicitypickleball.'",
+      "title": "3 things coach jill taught me",
+      "tag": "BEGINNER BOOST",
+      "tagColor": "butter",
+      "startDate": "Dec 21",
+      "endDate": "Dec 27",
+      "brief": "Hook (0-3s): text on screen 'i was nervous my first day at mile hi, here are 3 things that fixed it.' Then 3 quick clips, one per tip, each with its own text card: 1) stand behind the kitchen line and don't panic, 2) soft dinks beat hard hits, 3) ask Coach Jill, she loves beginners. Film the clips on an indoor court with JOOLA paddles and end in front of the GAME ON wall pointing at the lens: 'your turn.' Warm, friendly track, portrait, 20 to 25 seconds. Caption: 'beginners welcome @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/picklemaxing",
-        "https://www.tiktok.com/discover/gymmaxxing-sport-transformation"
+        "https://www.tiktok.com/discover/pickleball-tips-for-beginners",
+        "https://www.tiktok.com/discover/pickleball-beginner-mistakes"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
-      "assignedTo": ["2","3","7"],
-      "trendSource": "Dictionary.com named 'maxxing' its 2026 Word of the Year, with 'gymmaxxing' as the top fitness application, per New Engen's November 2026 social fitness trend guide. The before-and-after format slots naturally into the pickleball court transformation story. This is a non-pickleball viral trend adapted for Mile Hi. Discover links used because no pickleball-specific example URL was findable.",
-      "hookFormat": "transformation"
+      "assignedTo": [
+        "2",
+        "3",
+        "7"
+      ],
+      "trendSource": "Number-plus-promise hooks keep winning on TikTok sport and fitness pages, and Gen Z is now 28.8% of all pickleball players, so beginner reassurance is on-strategy. No single source video was findable, so this is a format recommendation. Discover links used and flagged.",
+      "hookFormat": "number+promise"
     },
     {
       "id": "trend-4",
-      "title": "best thing i never planned",
-      "tag": "BEST DECISION EVER",
-      "tagColor": "butter",
-      "startDate": "Dec 14",
-      "endDate": "Dec 20",
-      "brief": "The 'dump him and play pickleball' format went viral in 2026 as a lighthearted social-proof hook. Broaden it to any life upgrade: stand on Court 1 or in front of the navy GAME ON wall and film a talking-head or text-only clip. Opening text: 'the best decision I made this year was completely unplanned.' Follow with 2 to 3 short clips showing the courts, your JOOLA paddle, and a rally or dink exchange with someone you met at Mile Hi. Final text: 'you know if you know.' Ask a friend to come on camera with you if possible. Portrait, 20 to 30 seconds. Caption: 'ngl this changed everything · tag someone who needs to hear this · @milehicitypickleball.'",
+      "title": "how life sounds after the third shot drop",
+      "tag": "SOUNDS SO GOOD",
+      "tagColor": "aqua",
+      "startDate": "Dec 21",
+      "endDate": "Dec 27",
+      "brief": "This is the 'how life sounds' format, where a caption names a scenario and a calm song plays over it. Open with text: 'how life sounds when you finally land your first dink.' Show a slow, satisfying clip of a clean dink, the ball landing soft over the net, then a smile or quiet fist pump. Repeat with 2 more scenes: 'when the whole court says good shot' and 'when Coach Jill says you're ready for the next level.' Use SZA's 'Good Days' for this one. The slow, peaceful mood is intentional here, it is the point of the format, so keep cuts smooth and let the clips breathe. Portrait, 15 to 25 seconds, end on the GAME ON wall. Caption: 'good days at @milehicitypickleball.'",
       "examples": [
-        "https://www.tiktok.com/discover/dump-him-play-pickleball",
-        "https://www.tiktok.com/discover/best-decision-unplanned-sport"
+        "https://www.tiktok.com/discover/how-life-sounds-trend",
+        "https://www.tiktok.com/discover/sza-good-days-trend"
       ],
       "dropFolder": "https://drive.google.com/drive/folders/1pN-OwdUFXkfe0zFRzv3VWUK28Qmh368J",
-      "assignedTo": ["4","6","8","9"],
-      "trendSource": "The 'dump him and play pickleball' TikTok trend went viral in 2026 as a community-entry social proof hook, featured by pickleball.com. The broader 'best decision I never planned' variation adds community warmth without the relationship-specific angle, keeping it relevant for all creators. Discover links used because no pickleball-specific example URL was findable.",
-      "hookFormat": "social proof"
+      "assignedTo": [
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "trendSource": "Daily Dot documents the 'how life sounds' trend on SZA's 'Good Days', with a fresh round of it covered March 2026, and Later logged a 'how my life sounds' variant on Dec 11, 2026. Reusable template for any scenario. Discover links used because no pickleball example URL was findable.",
+      "hookFormat": "pov"
     }
   ],
   "creators": [
@@ -478,32 +500,344 @@
       },
       "editedFolder": "https://drive.google.com/drive/folders/1DqHe-NznelOogBpNzZUsaNG86jQN7Co8",
       "editedClips": [
-        {"driveId": "1NMYKoHjXxcec0Zs4d_C9L1cPut-5Rltk", "title": "clip 09/29", "addedAt": "2026-09-29", "caption": "september at mile hi and court 1 is still giving 🏓 this one's for the regulars, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1EXcC9lMxQp_p1IXD9Z43pmlrw4-kNUXe", "title": "clip 09/29", "addedAt": "2026-09-29", "caption": "fall at mile hi hits a little different · court 1 never misses though 💛 come thru", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballduo"], "status": "ready"},
-        {"driveId": "1oQyPZLW7Jltj9JlBHxBeA1s8SA0DwzEq", "title": "clip 09/29", "addedAt": "2026-09-29", "caption": "three clips in one week from court 1 and the energy is still up 💛 mile hi never slows", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#summeranthem"], "status": "ready"},
-        {"driveId": "1McIeTiDB-jgqLguXlKgnK50wv-LX7Km_", "title": "clip 07/31", "addedAt": "2026-07-31", "caption": "end of july at mile hi and court 1 is still the main character 🏓 no days off, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1OQ1c3KoVPGIAlnYpitikjzFHcyCCefe3", "title": "clip 07/31", "addedAt": "2026-07-31", "caption": "catching everything on court 1 this week · the rally doesn't stop at mile hi 💛", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballfit","#genzpickleball"], "status": "ready"},
-        {"driveId": "1O8k1uE4dOkbt7dC69dwc6seJFNfx6Kr0", "title": "clip 07/31", "addedAt": "2026-07-31", "caption": "july wrapping up but the mile hi grind never does 🏓 court 1 is still showing up", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1iSH60dTJ048g6PbvJlIF56f27-WintRo", "title": "clip 07/22", "addedAt": "2026-07-22", "caption": "tuesday at court 1 and mile hi just keeps delivering 💛 drop what u think below", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1Pp-Skrjad71lfv04DIDb1mTAm25mm2Im", "title": "clip 07/22", "addedAt": "2026-07-22", "caption": "this week's court 1 moment and it was absolutely worth every second 🏓 mile hi, always", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballcommunity"], "status": "ready"},
-        {"driveId": "1psNtVke_6sAxwKI5Yh0XXzyeGHQ-qfWG", "title": "clip 07/22", "addedAt": "2026-07-22", "caption": "three drops this week · court 1 at mile hi is just built for this 💛 lmk which one hit", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1qnUfjBsxhbDltIA4KjITSBur9J-p699V", "title": "clip 07/17", "addedAt": "2026-07-17", "caption": "thursday drop is up and court 1 was fully on it this week 💛 mile hi : always delivering, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1eyJRj_ZBmqAFY2xROM1AuSZVxKih5xHL", "title": "clip 07/17", "addedAt": "2026-07-17", "caption": "second one from this week and the energy just doesn't quit 🏓 court 1 at mile hi, come find us", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "14cxbZfs-FU2Qs51-17c0AJcT7OWDjx2e", "title": "clip 07/17", "addedAt": "2026-07-17", "caption": "three posts this week · court 1 has been everything 💛 mile hi just keeps showing up, u know the vibe", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#summeranthem"], "status": "ready"},
-        {"driveId": "1rPbiRGdO8UWEuf04EgmP0Rzu4rBFJeIG", "title": "clip 07/08", "addedAt": "2026-07-08", "caption": "the clip from this week that just had to go up 💛 mile hi court 1 and the vibe never lies", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballcomedy"], "status": "ready"},
-        {"driveId": "1fmU-Qv370oN5mek_pUVaHOR7d4qBK_AA", "title": "clip 07/08", "addedAt": "2026-07-08", "caption": "court 1 had a moment this week and we caught it 🏓 mile hi : this is what the game feels like", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1_UnygmPLwFIy2sxfFoY-1TrIc3Mq1bNs", "title": "clip 07/08", "addedAt": "2026-07-08", "caption": "another angle, same energy · mile hi court 1 delivering again this week 🏓 drop ur thoughts", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#tenniscore"], "status": "ready"},
-        {"driveId": "1Ho-zexAxD-uWHDfwrsVbEmxFTCPDJHCp", "title": "clip 07/08", "addedAt": "2026-07-08", "caption": "something about court 1 at mile hi this week just hit different 💛 u had to see it, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1l7BvzYeC6eY4lgjh-v_qOXZ41kWgCdp3", "title": "clip 07/08", "addedAt": "2026-07-08", "caption": "quick one from court 1 this week · small clip big energy, mile hi always delivers 💛", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#summeranthem"], "status": "ready"},
-        {"driveId": "1nucNh5vLovwLLmN8gLU5MgDun4f02Avf", "title": "clip 6/23", "addedAt": "2026-06-23", "caption": "the official reaction when u miss ur serve at mile hi 😭 someone tell me i'm not the only one. court 1 calling this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballbeginner","#genzpickleball"], "status": "ready"},
-        {"driveId": "18pr8BCmHlgpNTn5_QNfR3pSZL377ZiHZ", "title": "clip 6/23", "addedAt": "2026-06-23", "caption": "the real ones know · mile hi on a monday is a whole different vibe 💛 court 1 open", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1pS31D5IWSBJHJPayJ9qnv_1Al86Y1WO6", "title": "clip 6/23", "addedAt": "2026-06-23", "caption": "tiny clip, big energy 🏓 this is what court 1 at mile hi looks like on a tuesday", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1fvIMIpysf1Nlo0IfjxKvHtf0UIBfMJEG", "title": "clip 6/22", "addedAt": "2026-06-22", "caption": "another sunday, another court 1 session 🏓 mile hi is home base for real, come find us", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1ow9QD52mpaepWR6kBfwpfZsUDvQ_AUUZ", "title": "clip 6/22", "addedAt": "2026-06-22", "caption": "sunday at mile hi before the week even gets going 💛 court 1 is always the warmup. see u there", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "14gKhgIWKWyAeVfq3VjkGrX5Td5qKFOqu", "title": "clip 6/14", "addedAt": "2026-06-14", "caption": "the clip from last sunday that still lives rent free 💛 court 1 energy doesn't quit", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1k4c9WcAlqWSN1JWCzc93V5WgJn_urioq", "title": "clip 6/14", "addedAt": "2026-06-14", "caption": "mile hi everyday, genuinely no days off 🏓 court 1 is always open if u know where to find us", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1by5-PvUslwc1giOkNef8Z--cXvLv7Sqp", "title": "clip 6/14", "addedAt": "2026-06-14", "caption": "this one had to go up · mile hi doesn't miss 🏓 lmk what u think, drop it below", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1Z3AdO5vl9--ALQ0DHBqsgxqglZKMgNjG", "title": "clip 6/14", "addedAt": "2026-06-14", "caption": "court 1 in june is just that spot 💛 come thru and see what we're building at mile hi", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"}
+        {
+          "driveId": "1NMYKoHjXxcec0Zs4d_C9L1cPut-5Rltk",
+          "title": "clip 09/29",
+          "addedAt": "2026-09-29",
+          "caption": "september at mile hi and court 1 is still giving 🏓 this one's for the regulars, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1EXcC9lMxQp_p1IXD9Z43pmlrw4-kNUXe",
+          "title": "clip 09/29",
+          "addedAt": "2026-09-29",
+          "caption": "fall at mile hi hits a little different · court 1 never misses though 💛 come thru",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1oQyPZLW7Jltj9JlBHxBeA1s8SA0DwzEq",
+          "title": "clip 09/29",
+          "addedAt": "2026-09-29",
+          "caption": "three clips in one week from court 1 and the energy is still up 💛 mile hi never slows",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1McIeTiDB-jgqLguXlKgnK50wv-LX7Km_",
+          "title": "clip 07/31",
+          "addedAt": "2026-07-31",
+          "caption": "end of july at mile hi and court 1 is still the main character 🏓 no days off, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1OQ1c3KoVPGIAlnYpitikjzFHcyCCefe3",
+          "title": "clip 07/31",
+          "addedAt": "2026-07-31",
+          "caption": "catching everything on court 1 this week · the rally doesn't stop at mile hi 💛",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballfit",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1O8k1uE4dOkbt7dC69dwc6seJFNfx6Kr0",
+          "title": "clip 07/31",
+          "addedAt": "2026-07-31",
+          "caption": "july wrapping up but the mile hi grind never does 🏓 court 1 is still showing up",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1iSH60dTJ048g6PbvJlIF56f27-WintRo",
+          "title": "clip 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "tuesday at court 1 and mile hi just keeps delivering 💛 drop what u think below",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1Pp-Skrjad71lfv04DIDb1mTAm25mm2Im",
+          "title": "clip 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "this week's court 1 moment and it was absolutely worth every second 🏓 mile hi, always",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballcommunity"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1psNtVke_6sAxwKI5Yh0XXzyeGHQ-qfWG",
+          "title": "clip 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "three drops this week · court 1 at mile hi is just built for this 💛 lmk which one hit",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1qnUfjBsxhbDltIA4KjITSBur9J-p699V",
+          "title": "clip 07/17",
+          "addedAt": "2026-07-17",
+          "caption": "thursday drop is up and court 1 was fully on it this week 💛 mile hi : always delivering, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1eyJRj_ZBmqAFY2xROM1AuSZVxKih5xHL",
+          "title": "clip 07/17",
+          "addedAt": "2026-07-17",
+          "caption": "second one from this week and the energy just doesn't quit 🏓 court 1 at mile hi, come find us",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "14cxbZfs-FU2Qs51-17c0AJcT7OWDjx2e",
+          "title": "clip 07/17",
+          "addedAt": "2026-07-17",
+          "caption": "three posts this week · court 1 has been everything 💛 mile hi just keeps showing up, u know the vibe",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1rPbiRGdO8UWEuf04EgmP0Rzu4rBFJeIG",
+          "title": "clip 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "the clip from this week that just had to go up 💛 mile hi court 1 and the vibe never lies",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballcomedy"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1fmU-Qv370oN5mek_pUVaHOR7d4qBK_AA",
+          "title": "clip 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "court 1 had a moment this week and we caught it 🏓 mile hi : this is what the game feels like",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1_UnygmPLwFIy2sxfFoY-1TrIc3Mq1bNs",
+          "title": "clip 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "another angle, same energy · mile hi court 1 delivering again this week 🏓 drop ur thoughts",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#tenniscore"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1Ho-zexAxD-uWHDfwrsVbEmxFTCPDJHCp",
+          "title": "clip 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "something about court 1 at mile hi this week just hit different 💛 u had to see it, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1l7BvzYeC6eY4lgjh-v_qOXZ41kWgCdp3",
+          "title": "clip 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "quick one from court 1 this week · small clip big energy, mile hi always delivers 💛",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1nucNh5vLovwLLmN8gLU5MgDun4f02Avf",
+          "title": "clip 6/23",
+          "addedAt": "2026-06-23",
+          "caption": "the official reaction when u miss ur serve at mile hi 😭 someone tell me i'm not the only one. court 1 calling this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballbeginner",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "18pr8BCmHlgpNTn5_QNfR3pSZL377ZiHZ",
+          "title": "clip 6/23",
+          "addedAt": "2026-06-23",
+          "caption": "the real ones know · mile hi on a monday is a whole different vibe 💛 court 1 open",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1pS31D5IWSBJHJPayJ9qnv_1Al86Y1WO6",
+          "title": "clip 6/23",
+          "addedAt": "2026-06-23",
+          "caption": "tiny clip, big energy 🏓 this is what court 1 at mile hi looks like on a tuesday",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1fvIMIpysf1Nlo0IfjxKvHtf0UIBfMJEG",
+          "title": "clip 6/22",
+          "addedAt": "2026-06-22",
+          "caption": "another sunday, another court 1 session 🏓 mile hi is home base for real, come find us",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1ow9QD52mpaepWR6kBfwpfZsUDvQ_AUUZ",
+          "title": "clip 6/22",
+          "addedAt": "2026-06-22",
+          "caption": "sunday at mile hi before the week even gets going 💛 court 1 is always the warmup. see u there",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "14gKhgIWKWyAeVfq3VjkGrX5Td5qKFOqu",
+          "title": "clip 6/14",
+          "addedAt": "2026-06-14",
+          "caption": "the clip from last sunday that still lives rent free 💛 court 1 energy doesn't quit",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1k4c9WcAlqWSN1JWCzc93V5WgJn_urioq",
+          "title": "clip 6/14",
+          "addedAt": "2026-06-14",
+          "caption": "mile hi everyday, genuinely no days off 🏓 court 1 is always open if u know where to find us",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1by5-PvUslwc1giOkNef8Z--cXvLv7Sqp",
+          "title": "clip 6/14",
+          "addedAt": "2026-06-14",
+          "caption": "this one had to go up · mile hi doesn't miss 🏓 lmk what u think, drop it below",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1Z3AdO5vl9--ALQ0DHBqsgxqglZKMgNjG",
+          "title": "clip 6/14",
+          "addedAt": "2026-06-14",
+          "caption": "court 1 in june is just that spot 💛 come thru and see what we're building at mile hi",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        }
       ]
     },
     {
@@ -519,18 +853,134 @@
       "driveFolder": "https://drive.google.com/drive/folders/1LAGGBCrmnyIGAC2zoBvTcJ2EhnB7vrhL",
       "joined": "May 2026",
       "vibe": "Solid output · 3 edited",
-      "stats": {"editedVideos": 9, "igPosts": 31, "igFollowers": 1417, "videoCount": 9, "totalLikes": 0, "totalViews": 0, "bestVideo": 0},
+      "stats": {
+        "editedVideos": 9,
+        "igPosts": 31,
+        "igFollowers": 1417,
+        "videoCount": 9,
+        "totalLikes": 0,
+        "totalViews": 0,
+        "bestVideo": 0
+      },
       "editedFolder": "https://drive.google.com/drive/folders/1gWzH_eWudol4o4zbYQOj0LTM2mLo_3Gl",
       "editedClips": [
-        {"driveId": "1GjNBFWmKwY4WiefJYw1xXK68WiQ_yLly", "title": "Final video 9 14/7", "addedAt": "2026-07-14", "caption": "video nine and the mile hi grind is absolutely still going 💛 court 1 calling this week, come thru", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1TgKoY6OTL1wK0aQ5wud8fyY5wS0g7PjW", "title": "final video 8 7/14", "addedAt": "2026-07-14", "caption": "eight down and still not done · this is what the mile hi summer looks like 🏓 court 1, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#summeranthem"], "status": "ready"},
-        {"driveId": "1036Om4HZ1X1hj7eDSVWQ57SyQzSG1gmp", "title": "final video 7 7/14", "addedAt": "2026-07-14", "caption": "seven videos in and mile hi is still giving us something worth posting 💛 court 1 this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1vGzR90hR6MaxndSCrDQSAfyJ8li8RRjP", "title": "final video 6 - 6/14", "addedAt": "2026-06-14", "caption": "manifesting that perfect mile hi shot today 🙏 paddles up · who's pulling up to court 1 this week?", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#joola"], "status": "ready"},
-        {"driveId": "1cNl16gJU5GjZ7y2yTRahL277PU8xkgsv", "title": "final video 5 - 6/14", "addedAt": "2026-06-14", "caption": "five clips in and we are genuinely not slowing down 🏓 mile hi : court 1 : this week, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1G8Vb3YzyLqOOMiYGwJmzopmI_uPx0_Hx", "title": "final video 4 - 6/14", "addedAt": "2026-06-14", "caption": "video four and the energy is only going up 💛 court 1 at mile hi is calling, come thru", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballfit"], "status": "ready"},
-        {"driveId": "1MJrBtqBt3J7memyE9NexAf-Humm1zZc7", "title": "final video 1 · 6/4", "addedAt": "2026-06-04", "caption": "video one · this is where our mile hi era started 🏓 court 1, first serve, let's go", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#firstpickle"], "status": "ready"},
-        {"driveId": "1lB53gcULvxV2QVqDmWXUMyYn6sxa7bT5", "title": "final video 3 · 6/4", "addedAt": "2026-06-04", "caption": "video three in and we're just warming up 💛 mile hi energy doesn't stop. court 1", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1wUqbPC1Mu3AgIVw69y15lKpzVSQYbkAN", "title": "final video 2 · 6/4", "addedAt": "2026-06-04", "caption": "video two is the one we've been waiting to post 🏓 mile hi : always worth the wait", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"}
+        {
+          "driveId": "1GjNBFWmKwY4WiefJYw1xXK68WiQ_yLly",
+          "title": "Final video 9 14/7",
+          "addedAt": "2026-07-14",
+          "caption": "video nine and the mile hi grind is absolutely still going 💛 court 1 calling this week, come thru",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1TgKoY6OTL1wK0aQ5wud8fyY5wS0g7PjW",
+          "title": "final video 8 7/14",
+          "addedAt": "2026-07-14",
+          "caption": "eight down and still not done · this is what the mile hi summer looks like 🏓 court 1, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1036Om4HZ1X1hj7eDSVWQ57SyQzSG1gmp",
+          "title": "final video 7 7/14",
+          "addedAt": "2026-07-14",
+          "caption": "seven videos in and mile hi is still giving us something worth posting 💛 court 1 this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1vGzR90hR6MaxndSCrDQSAfyJ8li8RRjP",
+          "title": "final video 6 - 6/14",
+          "addedAt": "2026-06-14",
+          "caption": "manifesting that perfect mile hi shot today 🙏 paddles up · who's pulling up to court 1 this week?",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#joola"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1cNl16gJU5GjZ7y2yTRahL277PU8xkgsv",
+          "title": "final video 5 - 6/14",
+          "addedAt": "2026-06-14",
+          "caption": "five clips in and we are genuinely not slowing down 🏓 mile hi : court 1 : this week, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1G8Vb3YzyLqOOMiYGwJmzopmI_uPx0_Hx",
+          "title": "final video 4 - 6/14",
+          "addedAt": "2026-06-14",
+          "caption": "video four and the energy is only going up 💛 court 1 at mile hi is calling, come thru",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballfit"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1MJrBtqBt3J7memyE9NexAf-Humm1zZc7",
+          "title": "final video 1 · 6/4",
+          "addedAt": "2026-06-04",
+          "caption": "video one · this is where our mile hi era started 🏓 court 1, first serve, let's go",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#firstpickle"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1lB53gcULvxV2QVqDmWXUMyYn6sxa7bT5",
+          "title": "final video 3 · 6/4",
+          "addedAt": "2026-06-04",
+          "caption": "video three in and we're just warming up 💛 mile hi energy doesn't stop. court 1",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1wUqbPC1Mu3AgIVw69y15lKpzVSQYbkAN",
+          "title": "final video 2 · 6/4",
+          "addedAt": "2026-06-04",
+          "caption": "video two is the one we've been waiting to post 🏓 mile hi : always worth the wait",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        }
       ]
     },
     {
@@ -541,33 +991,262 @@
       "instagramHandle": "",
       "tiktok": "https://www.tiktok.com/@bubble.gumcherryp0p0",
       "tiktokHandle": "@bubble.gumcherryp0p0",
-      "tiktokAlts": [{"handle": "@im..izzy_", "url": "https://www.tiktok.com/@im..izzy_"}],
+      "tiktokAlts": [
+        {
+          "handle": "@im..izzy_",
+          "url": "https://www.tiktok.com/@im..izzy_"
+        }
+      ],
       "phone": "",
       "email": "",
       "driveFolder": "https://drive.google.com/drive/folders/1DnOOt7te3_NDCjryFmL_192PHDZ_Y1tj",
       "joined": "May 2026",
       "vibe": "Producing fast · 6 clips this week",
-      "stats": {"editedVideos": 18, "igPosts": null, "igFollowers": null, "videoCount": 18, "totalLikes": 0, "totalViews": 0, "bestVideo": 0},
+      "stats": {
+        "editedVideos": 18,
+        "igPosts": null,
+        "igFollowers": null,
+        "videoCount": 18,
+        "totalLikes": 0,
+        "totalViews": 0,
+        "bestVideo": 0
+      },
       "editedFolder": "https://drive.google.com/drive/folders/1vn6XwAL59tXRm3H2sGTC1xOOP_vXRAah",
       "editedClips": [
-        {"driveId": "1nKpFnrVocJczU3kHLuWcHRBauodDAT9z", "title": "content · 07/22", "addedAt": "2026-07-22", "caption": "back on court 1 and the energy is different this week 🏓 mile hi calling, come see for yourself", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1y79NNlw0EXa3ttmBeiT-5dyztLqaq7Z2", "title": "content · 07/22", "addedAt": "2026-07-22", "caption": "can't stop won't stop at mile hi · court 1 is home base and u already know the vibe 💛", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "14n1PIuH4N8bM7DxwR8yjoydG1ANH_xit", "title": "content · 07/22", "addedAt": "2026-07-22", "caption": "three posts this week and still not done · mile hi court 1 just keeps going 🏓 lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1vx0ECWFZn7vii3Ffyy6RflAmBqn-aEnW", "title": "content · 07/17", "addedAt": "2026-07-17", "caption": "fresh content from court 1 and mile hi did not disappoint 💛 this is the energy we're building, come see", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1bZpeWUCOWlmcaOjXWpyc4v9hgwKk82Cu", "title": "content · 07/17", "addedAt": "2026-07-17", "caption": "couldn't pick just one this week · both had to go up 🏓 mile hi court 1, no days off, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "19cKBC8nGaDeBh9n-JGZ47J0E1LhzZehw", "title": "content · 07/17", "addedAt": "2026-07-17", "caption": "three posts from court 1 this week and the vibe is locked 💛 mile hi : this is the summer, u in?", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#summeranthem"], "status": "ready"},
-        {"driveId": "1bwqC1WHzNGzkFQ7H-jsQLBtEGPhN5FuH", "title": "content 12 · 07/08", "addedAt": "2026-07-08", "caption": "content twelve is up and the energy at mile hi is not letting up 💛 court 1 calling, come thru", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1eCXCb_QvFzx9F8x8gTwroI2V0eBfCGlF", "title": "coneten 11 · 07/08", "addedAt": "2026-07-08", "caption": "eleven pieces of content from mile hi and still not done 🏓 court 1 energy never quits, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#summeranthem"], "status": "ready"},
-        {"driveId": "1nEUFnxlGaNK7MMIZfWE6HdeMWrWI1FQN", "title": "clip 07/08", "addedAt": "2026-07-08", "caption": "this week at mile hi hit different and we had to post it 💛 court 1 : u know the vibe", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballcomedy"], "status": "ready"},
-        {"driveId": "1XEVjoLBkud9LLvgKuFe0EzLFOOqBVXRY", "title": "content10 · 07/08", "addedAt": "2026-07-08", "caption": "ten clips in and the mile hi era isn't stopping 🏓 court 1 this week, come see what we're building", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballduo"], "status": "ready"},
-        {"driveId": "1HjZO6nQed0fFpVtz3EFM7RQzRu_GZd-F", "title": "content8 · 07/03", "addedAt": "2026-07-03", "caption": "eight pieces in and the mile hi era is not slowing down 💛 court 1 this week, come find us", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#summeranthem"], "status": "ready"},
-        {"driveId": "1OO5NFSlKrvvFYJvee7qEFyGWOmrKEZc6", "title": "content7 · 07/03", "addedAt": "2026-07-03", "caption": "seven clips and we are just getting started 🏓 mile hi court 1 : the spot this summer, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballduo"], "status": "ready"},
-        {"driveId": "1LnsgJx7cMcF-_JuKYpbjZ8U1K09r7KPY", "title": "Content 6 · 6/17", "addedAt": "2026-06-17", "caption": "the verdict from the mile hi junior team 👀 do they recommend?? lmk in the comments. summer just hits different here 💛", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballkids","#genzpickleball"], "status": "ready"},
-        {"driveId": "1pPJhmOvEuxI7rkffMm3iF4UJuDM6fxft", "title": "content 6 · 6/13", "addedAt": "2026-06-13", "caption": "six pieces of content and still not done 💛 mile hi energy doesn't stop. court 1 this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1peR8LvVpNPuYChbZL3hhvk4et_Nna2iF", "title": "content 5 · 6/11", "addedAt": "2026-06-11", "caption": "content five from the mile hi courts 🏓 come tell us what u think in the comments", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1UECQTxatkwVaI2VWeuMCM4V9h4cSZ-EE", "title": "content 3 · 6/10", "addedAt": "2026-06-10", "caption": "content three dropping 🏓 building something real at mile hi. court 1 is the spot", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1b72HooFy8J2DxsfeQenMiWNkb8y_IiEb", "title": "content 2 · 6/10", "addedAt": "2026-06-10", "caption": "two clips in one week and this is truly just the beginning 💛 mile hi squad is really moving", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1uLXcDC1E12S64rVODjOtBGWXgdGpuM5h", "title": "content 1 · 5/30", "addedAt": "2026-05-30", "caption": "the first one always hits different 🏓 welcome to the mile hi era. court 1, u in?", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#firstpickle"], "status": "ready"}
+        {
+          "driveId": "1nKpFnrVocJczU3kHLuWcHRBauodDAT9z",
+          "title": "content · 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "back on court 1 and the energy is different this week 🏓 mile hi calling, come see for yourself",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1y79NNlw0EXa3ttmBeiT-5dyztLqaq7Z2",
+          "title": "content · 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "can't stop won't stop at mile hi · court 1 is home base and u already know the vibe 💛",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "14n1PIuH4N8bM7DxwR8yjoydG1ANH_xit",
+          "title": "content · 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "three posts this week and still not done · mile hi court 1 just keeps going 🏓 lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1vx0ECWFZn7vii3Ffyy6RflAmBqn-aEnW",
+          "title": "content · 07/17",
+          "addedAt": "2026-07-17",
+          "caption": "fresh content from court 1 and mile hi did not disappoint 💛 this is the energy we're building, come see",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1bZpeWUCOWlmcaOjXWpyc4v9hgwKk82Cu",
+          "title": "content · 07/17",
+          "addedAt": "2026-07-17",
+          "caption": "couldn't pick just one this week · both had to go up 🏓 mile hi court 1, no days off, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "19cKBC8nGaDeBh9n-JGZ47J0E1LhzZehw",
+          "title": "content · 07/17",
+          "addedAt": "2026-07-17",
+          "caption": "three posts from court 1 this week and the vibe is locked 💛 mile hi : this is the summer, u in?",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1bwqC1WHzNGzkFQ7H-jsQLBtEGPhN5FuH",
+          "title": "content 12 · 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "content twelve is up and the energy at mile hi is not letting up 💛 court 1 calling, come thru",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1eCXCb_QvFzx9F8x8gTwroI2V0eBfCGlF",
+          "title": "coneten 11 · 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "eleven pieces of content from mile hi and still not done 🏓 court 1 energy never quits, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1nEUFnxlGaNK7MMIZfWE6HdeMWrWI1FQN",
+          "title": "clip 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "this week at mile hi hit different and we had to post it 💛 court 1 : u know the vibe",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballcomedy"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1XEVjoLBkud9LLvgKuFe0EzLFOOqBVXRY",
+          "title": "content10 · 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "ten clips in and the mile hi era isn't stopping 🏓 court 1 this week, come see what we're building",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1HjZO6nQed0fFpVtz3EFM7RQzRu_GZd-F",
+          "title": "content8 · 07/03",
+          "addedAt": "2026-07-03",
+          "caption": "eight pieces in and the mile hi era is not slowing down 💛 court 1 this week, come find us",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1OO5NFSlKrvvFYJvee7qEFyGWOmrKEZc6",
+          "title": "content7 · 07/03",
+          "addedAt": "2026-07-03",
+          "caption": "seven clips and we are just getting started 🏓 mile hi court 1 : the spot this summer, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1LnsgJx7cMcF-_JuKYpbjZ8U1K09r7KPY",
+          "title": "Content 6 · 6/17",
+          "addedAt": "2026-06-17",
+          "caption": "the verdict from the mile hi junior team 👀 do they recommend?? lmk in the comments. summer just hits different here 💛",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballkids",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1pPJhmOvEuxI7rkffMm3iF4UJuDM6fxft",
+          "title": "content 6 · 6/13",
+          "addedAt": "2026-06-13",
+          "caption": "six pieces of content and still not done 💛 mile hi energy doesn't stop. court 1 this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1peR8LvVpNPuYChbZL3hhvk4et_Nna2iF",
+          "title": "content 5 · 6/11",
+          "addedAt": "2026-06-11",
+          "caption": "content five from the mile hi courts 🏓 come tell us what u think in the comments",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1UECQTxatkwVaI2VWeuMCM4V9h4cSZ-EE",
+          "title": "content 3 · 6/10",
+          "addedAt": "2026-06-10",
+          "caption": "content three dropping 🏓 building something real at mile hi. court 1 is the spot",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1b72HooFy8J2DxsfeQenMiWNkb8y_IiEb",
+          "title": "content 2 · 6/10",
+          "addedAt": "2026-06-10",
+          "caption": "two clips in one week and this is truly just the beginning 💛 mile hi squad is really moving",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1uLXcDC1E12S64rVODjOtBGWXgdGpuM5h",
+          "title": "content 1 · 5/30",
+          "addedAt": "2026-05-30",
+          "caption": "the first one always hits different 🏓 welcome to the mile hi era. court 1, u in?",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#firstpickle"
+          ],
+          "status": "ready"
+        }
       ]
     },
     {
@@ -583,7 +1262,15 @@
       "driveFolder": "https://drive.google.com/drive/folders/1rV7-xfHe9MRX7BLVpoUj5a5sZQ6NQY3e",
       "joined": "May 2026",
       "vibe": "Kids Camp content with Ellie",
-      "stats": {"editedVideos": 0, "igPosts": 1, "igFollowers": 807, "videoCount": 0, "totalLikes": 0, "totalViews": 0, "bestVideo": 0},
+      "stats": {
+        "editedVideos": 0,
+        "igPosts": 1,
+        "igFollowers": 807,
+        "videoCount": 0,
+        "totalLikes": 0,
+        "totalViews": 0,
+        "bestVideo": 0
+      },
       "editedFolder": "https://drive.google.com/drive/folders/1rV7-xfHe9MRX7BLVpoUj5a5sZQ6NQY3e"
     },
     {
@@ -599,20 +1286,160 @@
       "driveFolder": "https://drive.google.com/drive/folders/11eU_Mbk4GvD6u0jJjlfzY2naf70qhJkq",
       "joined": "May 2026",
       "vibe": "1 edited · needs more reps",
-      "stats": {"editedVideos": 11, "igPosts": 0, "igFollowers": 319, "videoCount": 11, "totalLikes": 0, "totalViews": 0, "bestVideo": 0},
+      "stats": {
+        "editedVideos": 11,
+        "igPosts": 0,
+        "igFollowers": 319,
+        "videoCount": 11,
+        "totalLikes": 0,
+        "totalViews": 0,
+        "bestVideo": 0
+      },
       "editedFolder": "https://drive.google.com/drive/folders/1JpRdgifUaqDp3fE1sUsd8CEvRrkUpP_C",
       "editedClips": [
-        {"driveId": "1A-hySFvvTe97Wc5T1vAjhotgOv0gTTN5", "title": "clip 07/15", "addedAt": "2026-07-15", "caption": "tuesday at mile hi and court 1 showed up for real 🏓 this one had to go up, drop ur thoughts", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1ayRBB2iUwl40z-k1vOKDp8FxFH97t77S", "title": "clip 07/09", "addedAt": "2026-07-09", "caption": "thursday at mile hi and court 1 was fully locked in 🏓 this week had moments, u had to be there", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballduo"], "status": "ready"},
-        {"driveId": "10loU5oNJCfEp33YEUh89lsvb0RREHtmW", "title": "clip 07/08", "addedAt": "2026-07-08", "caption": "wednesday session at mile hi hitting different 💛 court 1 is the spot, come thru this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#summeranthem"], "status": "ready"},
-        {"driveId": "1HCoif5JsAc_jpKvnET6kPEQmi1OZgQJ_", "title": "clip 6/24", "addedAt": "2026-06-24", "caption": "tried the wooden guy filter on court 1 and he understood the assignment 🪵 court days hit different", "hashtags": ["#milehicitypickleball","#denverpickleball","#tiktokfilter","#genzpickleball"], "status": "ready"},
-        {"driveId": "16PMoDvRR9ZQa2fYABSRYTYIH54ird43d", "title": "clip 6/24", "addedAt": "2026-06-24", "caption": "some clips just speak for themselves and this is one of them 🏓 mile hi : court 1 : this is it", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballfit","#genzpickleball"], "status": "ready"},
-        {"driveId": "1S9SF8gRUW4rTo9n2HR_E8NhyxTMdeQXx", "title": "clip 6/24", "addedAt": "2026-06-24", "caption": "the clip that went up on a wednesday and that is perfectly fine 💛 court 1 at mile hi", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1DTsTCNgvFK8bfBaRdH8JpgriUwW11TpH", "title": "clip 6/21", "addedAt": "2026-06-21", "caption": "sunday reset at mile hi, and court 1 before the week even starts 💛 this is the move, come get it", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1vJ78Or9tKOnWELMeil8ji4V3kWsJxRbL", "title": "clip 6/21", "addedAt": "2026-06-21", "caption": "sunday energy on court 1 · mile hi is the vibe and u already know 🏓 lmk if u pulled up", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1sXGQm8UugbBYA05PlJZKtJr_8KyPTsOg", "title": "clip 6/12", "addedAt": "2026-06-12", "caption": "the vibe at mile hi in june is just built different 💛 court 1 · u know the spot", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1fAX1jHQ5oU5VtE6SnD7IuGLmYT2vSvJd", "title": "clip 6/12", "addedAt": "2026-06-12", "caption": "friday at mile hi is a whole thing 🏓 pulling up to court 1 every week, no miss", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1THvazjICQlYSg1BVpmlszNOsX1EO5YaW", "title": "first edit · 6/8", "addedAt": "2026-06-08", "caption": "first edit is up and the bar is already this high 🏓 mile hi : court 1 · let's go already", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#firstpickle"], "status": "ready"}
+        {
+          "driveId": "1A-hySFvvTe97Wc5T1vAjhotgOv0gTTN5",
+          "title": "clip 07/15",
+          "addedAt": "2026-07-15",
+          "caption": "tuesday at mile hi and court 1 showed up for real 🏓 this one had to go up, drop ur thoughts",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1ayRBB2iUwl40z-k1vOKDp8FxFH97t77S",
+          "title": "clip 07/09",
+          "addedAt": "2026-07-09",
+          "caption": "thursday at mile hi and court 1 was fully locked in 🏓 this week had moments, u had to be there",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "10loU5oNJCfEp33YEUh89lsvb0RREHtmW",
+          "title": "clip 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "wednesday session at mile hi hitting different 💛 court 1 is the spot, come thru this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1HCoif5JsAc_jpKvnET6kPEQmi1OZgQJ_",
+          "title": "clip 6/24",
+          "addedAt": "2026-06-24",
+          "caption": "tried the wooden guy filter on court 1 and he understood the assignment 🪵 court days hit different",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#tiktokfilter",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "16PMoDvRR9ZQa2fYABSRYTYIH54ird43d",
+          "title": "clip 6/24",
+          "addedAt": "2026-06-24",
+          "caption": "some clips just speak for themselves and this is one of them 🏓 mile hi : court 1 : this is it",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballfit",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1S9SF8gRUW4rTo9n2HR_E8NhyxTMdeQXx",
+          "title": "clip 6/24",
+          "addedAt": "2026-06-24",
+          "caption": "the clip that went up on a wednesday and that is perfectly fine 💛 court 1 at mile hi",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1DTsTCNgvFK8bfBaRdH8JpgriUwW11TpH",
+          "title": "clip 6/21",
+          "addedAt": "2026-06-21",
+          "caption": "sunday reset at mile hi, and court 1 before the week even starts 💛 this is the move, come get it",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1vJ78Or9tKOnWELMeil8ji4V3kWsJxRbL",
+          "title": "clip 6/21",
+          "addedAt": "2026-06-21",
+          "caption": "sunday energy on court 1 · mile hi is the vibe and u already know 🏓 lmk if u pulled up",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1sXGQm8UugbBYA05PlJZKtJr_8KyPTsOg",
+          "title": "clip 6/12",
+          "addedAt": "2026-06-12",
+          "caption": "the vibe at mile hi in june is just built different 💛 court 1 · u know the spot",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1fAX1jHQ5oU5VtE6SnD7IuGLmYT2vSvJd",
+          "title": "clip 6/12",
+          "addedAt": "2026-06-12",
+          "caption": "friday at mile hi is a whole thing 🏓 pulling up to court 1 every week, no miss",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1THvazjICQlYSg1BVpmlszNOsX1EO5YaW",
+          "title": "first edit · 6/8",
+          "addedAt": "2026-06-08",
+          "caption": "first edit is up and the bar is already this high 🏓 mile hi : court 1 · let's go already",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#firstpickle"
+          ],
+          "status": "ready"
+        }
       ]
     },
     {
@@ -628,27 +1455,251 @@
       "driveFolder": "https://drive.google.com/drive/folders/11e6fcFq-D4asJEvee5jTJowxpy-677hB",
       "joined": "May 2026",
       "vibe": "Just joined the squad",
-      "stats": {"editedVideos": 18, "igPosts": 13, "igFollowers": 1749, "videoCount": 18, "totalLikes": 0, "totalViews": 0, "bestVideo": 0},
+      "stats": {
+        "editedVideos": 18,
+        "igPosts": 13,
+        "igFollowers": 1749,
+        "videoCount": 18,
+        "totalLikes": 0,
+        "totalViews": 0,
+        "bestVideo": 0
+      },
       "editedFolder": "https://drive.google.com/drive/folders/1W13fJzDJw6KvmL5XiOC_M1z8Z7chR0FE",
       "editedClips": [
-        {"driveId": "1jQb6IncqoUC-xT2N7MvGPrK0is-0t6L4", "title": "edited18 · 07/31", "addedAt": "2026-07-31", "caption": "edit eighteen and the mile hi grind is still going strong 💛 court 1 every week, no stopping", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1-nvTbrE-OEsCkt7Sz3vPtTL0737VOTLm", "title": "edited17 · 07/31", "addedAt": "2026-07-31", "caption": "seventeen edits in and mile hi court 1 is still the vibe 🏓 lmk what u think of this one", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1vwet--wkY5XpuNolO1HZpLicLNTemOHH", "title": "edited16 · 07/31", "addedAt": "2026-07-31", "caption": "edit sixteen dropping at the end of july · mile hi doesn't take breaks and neither do we 💛", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballfit"], "status": "ready"},
-        {"driveId": "1av1bZHLSYxKs6S3KMppFL6zr4ML9O649", "title": "edited14 · 07/22", "addedAt": "2026-07-22", "caption": "fourteen edits and still finding new reasons to love court 1 💛 mile hi : come thru this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1eX5l9znE2zogkQDQ2GrL0ptn1VWQAv5f", "title": "edited13 · 07/22", "addedAt": "2026-07-22", "caption": "edit thirteen hits the feed · court 1 at mile hi keeps delivering every single week 🏓", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1MjrJ1a6yFTSLj9g-B9vtYtGBljiX-v2m", "title": "edited15 · 07/22", "addedAt": "2026-07-22", "caption": "fifteen edits in and the energy on court 1 hasn't dipped once 💛 mile hi is the move, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballfit"], "status": "ready"},
-        {"driveId": "1a9ps8cGBeHBPE89D4Wwgwb3w29tb9uaj", "title": "edited12 · 07/16", "addedAt": "2026-07-16", "caption": "twelve edits and still finding new moments at mile hi 💛 court 1 every week, this is the run we're on", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1da4s1UVEnG37dOGOfJOXRl0-kZ2qQjeg", "title": "edited11 · 07/16", "addedAt": "2026-07-16", "caption": "eleven edits in and the mile hi momentum is real 🏓 court 1 this week, come find us", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1TkOzj_P78Pc_OhdYiL9a9UU9XlW7EodQ", "title": "edited10 · 07/16", "addedAt": "2026-07-16", "caption": "double digits on edits and the mile hi energy hasn't dipped once 💛 court 1 calling, come thru this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#summeranthem"], "status": "ready"},
-        {"driveId": "1coaOp16JwSOBZTXSxz1QDMiBOCCGOBZb", "title": "edited8 · 07/08", "addedAt": "2026-07-08", "caption": "edit eight and the mile hi rhythm is fully locked in 💛 court 1 : we're not slowing down, lmk", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballduo"], "status": "ready"},
-        {"driveId": "1hv1vh5SmKKn4G5BsMoGtaRm9mYP4Gbvk", "title": "edited9 · 07/08", "addedAt": "2026-07-08", "caption": "nine edits in and still going 🏓 mile hi court 1 has been the move all summer, come thru", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#summeranthem"], "status": "ready"},
-        {"driveId": "1nD6bjWcSG8-kMKKUiFvO6BTW2dxz9mqQ", "title": "edited7 · 07/08", "addedAt": "2026-07-08", "caption": "edit seven up · the mile hi grind is real and i'm here for it 💛 court 1 every week", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#pickleballduo"], "status": "ready"},
-        {"driveId": "1xqBlF4z5J3ocgjs6TBW1-KNs5nQERri2", "title": "edited6 · 07/03", "addedAt": "2026-07-03", "caption": "sixth edit · still finding my stride at mile hi and loving every rally 🏓 court 1 calling this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1OrD4RKCpIEV9wsPXAqRwKkh1WcZHDPtR", "title": "edited5 · 07/03", "addedAt": "2026-07-03", "caption": "five edits and mile hi keeps giving us something worth posting 💛 court 1 is where it's at", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#summeranthem"], "status": "ready"},
-        {"driveId": "1VIHGnzp6443Jf9Fq4q6Ww4mpX8rSmWoY", "title": "edited4 · 07/03", "addedAt": "2026-07-03", "caption": "edit four · finding my groove at mile hi one court session at a time 🏓 lmk what u think", "hashtags": ["#milehicitypickleball","#denverpickleball","#genzpickleball","#pickleballduo"], "status": "ready"},
-        {"driveId": "1oB--hC9vlaAyiGoYZHtpSxyLrRBEZG0C", "title": "edited3 · 06/23", "addedAt": "2026-06-23", "caption": "three edits in and already finding the mile hi rhythm 🏓 court 1 is the move this week", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1H5f-C4tLngmAtfjJsfPdLb9j8pzHKTPF", "title": "edited2 · 06/23", "addedAt": "2026-06-23", "caption": "edit two · still new to mile hi but already feels like home 💛 lmk what u think", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#genzpickleball"], "status": "ready"},
-        {"driveId": "1L1Ah6uRUV5UokNglkn2RPHvj5IPGzxE9", "title": "edited1 · 06/23", "addedAt": "2026-06-23", "caption": "first edit up for the mile hi squad 🏓 just joined and already on court 1. come thru", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballcommunity","#firstpickle"], "status": "ready"}
+        {
+          "driveId": "1jQb6IncqoUC-xT2N7MvGPrK0is-0t6L4",
+          "title": "edited18 · 07/31",
+          "addedAt": "2026-07-31",
+          "caption": "edit eighteen and the mile hi grind is still going strong 💛 court 1 every week, no stopping",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1-nvTbrE-OEsCkt7Sz3vPtTL0737VOTLm",
+          "title": "edited17 · 07/31",
+          "addedAt": "2026-07-31",
+          "caption": "seventeen edits in and mile hi court 1 is still the vibe 🏓 lmk what u think of this one",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1vwet--wkY5XpuNolO1HZpLicLNTemOHH",
+          "title": "edited16 · 07/31",
+          "addedAt": "2026-07-31",
+          "caption": "edit sixteen dropping at the end of july · mile hi doesn't take breaks and neither do we 💛",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballfit"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1av1bZHLSYxKs6S3KMppFL6zr4ML9O649",
+          "title": "edited14 · 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "fourteen edits and still finding new reasons to love court 1 💛 mile hi : come thru this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1eX5l9znE2zogkQDQ2GrL0ptn1VWQAv5f",
+          "title": "edited13 · 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "edit thirteen hits the feed · court 1 at mile hi keeps delivering every single week 🏓",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1MjrJ1a6yFTSLj9g-B9vtYtGBljiX-v2m",
+          "title": "edited15 · 07/22",
+          "addedAt": "2026-07-22",
+          "caption": "fifteen edits in and the energy on court 1 hasn't dipped once 💛 mile hi is the move, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballfit"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1a9ps8cGBeHBPE89D4Wwgwb3w29tb9uaj",
+          "title": "edited12 · 07/16",
+          "addedAt": "2026-07-16",
+          "caption": "twelve edits and still finding new moments at mile hi 💛 court 1 every week, this is the run we're on",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1da4s1UVEnG37dOGOfJOXRl0-kZ2qQjeg",
+          "title": "edited11 · 07/16",
+          "addedAt": "2026-07-16",
+          "caption": "eleven edits in and the mile hi momentum is real 🏓 court 1 this week, come find us",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1TkOzj_P78Pc_OhdYiL9a9UU9XlW7EodQ",
+          "title": "edited10 · 07/16",
+          "addedAt": "2026-07-16",
+          "caption": "double digits on edits and the mile hi energy hasn't dipped once 💛 court 1 calling, come thru this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1coaOp16JwSOBZTXSxz1QDMiBOCCGOBZb",
+          "title": "edited8 · 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "edit eight and the mile hi rhythm is fully locked in 💛 court 1 : we're not slowing down, lmk",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1hv1vh5SmKKn4G5BsMoGtaRm9mYP4Gbvk",
+          "title": "edited9 · 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "nine edits in and still going 🏓 mile hi court 1 has been the move all summer, come thru",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1nD6bjWcSG8-kMKKUiFvO6BTW2dxz9mqQ",
+          "title": "edited7 · 07/08",
+          "addedAt": "2026-07-08",
+          "caption": "edit seven up · the mile hi grind is real and i'm here for it 💛 court 1 every week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1xqBlF4z5J3ocgjs6TBW1-KNs5nQERri2",
+          "title": "edited6 · 07/03",
+          "addedAt": "2026-07-03",
+          "caption": "sixth edit · still finding my stride at mile hi and loving every rally 🏓 court 1 calling this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1OrD4RKCpIEV9wsPXAqRwKkh1WcZHDPtR",
+          "title": "edited5 · 07/03",
+          "addedAt": "2026-07-03",
+          "caption": "five edits and mile hi keeps giving us something worth posting 💛 court 1 is where it's at",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#summeranthem"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1VIHGnzp6443Jf9Fq4q6Ww4mpX8rSmWoY",
+          "title": "edited4 · 07/03",
+          "addedAt": "2026-07-03",
+          "caption": "edit four · finding my groove at mile hi one court session at a time 🏓 lmk what u think",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#genzpickleball",
+            "#pickleballduo"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1oB--hC9vlaAyiGoYZHtpSxyLrRBEZG0C",
+          "title": "edited3 · 06/23",
+          "addedAt": "2026-06-23",
+          "caption": "three edits in and already finding the mile hi rhythm 🏓 court 1 is the move this week",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1H5f-C4tLngmAtfjJsfPdLb9j8pzHKTPF",
+          "title": "edited2 · 06/23",
+          "addedAt": "2026-06-23",
+          "caption": "edit two · still new to mile hi but already feels like home 💛 lmk what u think",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1L1Ah6uRUV5UokNglkn2RPHvj5IPGzxE9",
+          "title": "edited1 · 06/23",
+          "addedAt": "2026-06-23",
+          "caption": "first edit up for the mile hi squad 🏓 just joined and already on court 1. come thru",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballcommunity",
+            "#firstpickle"
+          ],
+          "status": "ready"
+        }
       ]
     },
     {
@@ -664,7 +1715,15 @@
       "driveFolder": "https://drive.google.com/drive/folders/15F1QnvHETPkhiTlU13hbfBNn404_vHV7",
       "joined": "May 2026",
       "vibe": "2 videos at root · IG/TikTok pending confirm",
-      "stats": {"editedVideos": 0, "igPosts": null, "igFollowers": null, "videoCount": 0, "totalLikes": 0, "totalViews": 0, "bestVideo": 0},
+      "stats": {
+        "editedVideos": 0,
+        "igPosts": null,
+        "igFollowers": null,
+        "videoCount": 0,
+        "totalLikes": 0,
+        "totalViews": 0,
+        "bestVideo": 0
+      },
       "editedFolder": "https://drive.google.com/drive/folders/15F1QnvHETPkhiTlU13hbfBNn404_vHV7",
       "editedClips": []
     },
@@ -681,12 +1740,56 @@
       "driveFolder": "https://drive.google.com/drive/folders/1y8f6VDWPJgEMU3_NtOn5sbNBJjU03sEI",
       "joined": "May 2026",
       "vibe": "Dedicated MHP account · 2 edited",
-      "stats": {"editedVideos": 3, "igPosts": 0, "igFollowers": 32, "videoCount": 3, "totalLikes": 0, "totalViews": 0, "bestVideo": 0},
+      "stats": {
+        "editedVideos": 3,
+        "igPosts": 0,
+        "igFollowers": 32,
+        "videoCount": 3,
+        "totalLikes": 0,
+        "totalViews": 0,
+        "bestVideo": 0
+      },
       "editedFolder": "https://drive.google.com/drive/folders/16anZATQXyzz6SlMO6JAmnDT_MabWKCw1",
       "editedClips": [
-        {"driveId": "1LtHfDIdK5fBArFNZXoyZkTjzmPQqHjFd", "title": "jamesonodonnell061226", "addedAt": "2026-06-13", "caption": "home base 🏓 see u on the courts this week. mile hi : POV", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballhome","#genzpickleball"], "status": "ready"},
-        {"driveId": "1B_YDVBYu7SzS4NC3UZDcrgFB7ROAr03e", "title": "Jameson 6/9", "addedAt": "2026-06-10", "caption": "tuesday night at mile hi hits different when the courts are yours 🏓 home base · court 1", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballhome","#genzpickleball"], "status": "ready"},
-        {"driveId": "1k_z6TPDHeZASpGQbDdS1TkgtvWiwK7zq", "title": "Jameson 6/4", "addedAt": "2026-06-04", "caption": "the original mile hi clip · started from court 1 and we're still here 💛 home is home", "hashtags": ["#milehicitypickleball","#denverpickleball","#pickleballhome","#firstpickle"], "status": "ready"}
+        {
+          "driveId": "1LtHfDIdK5fBArFNZXoyZkTjzmPQqHjFd",
+          "title": "jamesonodonnell061226",
+          "addedAt": "2026-06-13",
+          "caption": "home base 🏓 see u on the courts this week. mile hi : POV",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballhome",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1B_YDVBYu7SzS4NC3UZDcrgFB7ROAr03e",
+          "title": "Jameson 6/9",
+          "addedAt": "2026-06-10",
+          "caption": "tuesday night at mile hi hits different when the courts are yours 🏓 home base · court 1",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballhome",
+            "#genzpickleball"
+          ],
+          "status": "ready"
+        },
+        {
+          "driveId": "1k_z6TPDHeZASpGQbDdS1TkgtvWiwK7zq",
+          "title": "Jameson 6/4",
+          "addedAt": "2026-06-04",
+          "caption": "the original mile hi clip · started from court 1 and we're still here 💛 home is home",
+          "hashtags": [
+            "#milehicitypickleball",
+            "#denverpickleball",
+            "#pickleballhome",
+            "#firstpickle"
+          ],
+          "status": "ready"
+        }
       ]
     }
   ],
@@ -702,16 +1805,36 @@
         "label": "Belle's picks · 4 trends to study this week",
         "note": "Open each one, watch a couple times, then make it yours. You can absolutely use the same format · the hook, the cuts, the pacing · just adapt it to our Mile Hi vibe and bring your own creativity and personality to it. The format is the base, your voice is what makes it land.",
         "items": [
-          {"url": "https://www.tiktok.com/t/ZTBVoL7gf/", "label": "ref 1"},
-          {"url": "https://www.tiktok.com/t/ZTBVEE7rS/", "label": "ref 2"},
-          {"url": "https://www.tiktok.com/t/ZTBVoBkgH/", "label": "ref 3"},
-          {"url": "https://www.tiktok.com/t/ZTBGMdnbu/", "label": "ref 4"}
+          {
+            "url": "https://www.tiktok.com/t/ZTBVoL7gf/",
+            "label": "ref 1"
+          },
+          {
+            "url": "https://www.tiktok.com/t/ZTBVEE7rS/",
+            "label": "ref 2"
+          },
+          {
+            "url": "https://www.tiktok.com/t/ZTBVoBkgH/",
+            "label": "ref 3"
+          },
+          {
+            "url": "https://www.tiktok.com/t/ZTBGMdnbu/",
+            "label": "ref 4"
+          }
         ]
       },
       "intro": "Hey guys! 💛 I'm really loving the performance and energy you're bringing this week. The personality, the effort, the storytelling, it's all showing up on screen and the squad is moving as one. Before you film the next round, peep the four TikTok refs at the top of this card · those are formats you can absolutely take and run with, just adapt them to Mile Hi and add your own creativity and personality on top. Two quick reminders below.",
       "rules": [
-        {"n": "01", "title": "🔠 double-check your font before you export", "body": "Quick eye on the text style every single time before you hit export. Are you on Quicksand Bold lowercase for the main caption + Anton ALL CAPS for the punch label, or did CapCut default back to its system font? Defaults make the feed look random and break the squad look. The full font recipe lives in section 07 'before you post' at the bottom of this portal · open it before every edit. Same fonts every video so the grid reads as one team."},
-        {"n": "02", "title": "📱 don't forget to tag us on TikTok", "body": "Every single TikTok you post needs to tag @milehicitypickleball in the caption (and mention us in the video if it fits naturally). I've seen a couple of posts go up without the tag · please don't forget. TikTok uses tags to connect content across accounts, so when ours is missing, the algorithm doesn't link you to our page. Tag us every time, no exceptions."}
+        {
+          "n": "01",
+          "title": "🔠 double-check your font before you export",
+          "body": "Quick eye on the text style every single time before you hit export. Are you on Quicksand Bold lowercase for the main caption + Anton ALL CAPS for the punch label, or did CapCut default back to its system font? Defaults make the feed look random and break the squad look. The full font recipe lives in section 07 'before you post' at the bottom of this portal · open it before every edit. Same fonts every video so the grid reads as one team."
+        },
+        {
+          "n": "02",
+          "title": "📱 don't forget to tag us on TikTok",
+          "body": "Every single TikTok you post needs to tag @milehicitypickleball in the caption (and mention us in the video if it fits naturally). I've seen a couple of posts go up without the tag · please don't forget. TikTok uses tags to connect content across accounts, so when ours is missing, the algorithm doesn't link you to our page. Tag us every time, no exceptions."
+        }
       ],
       "outro": "Keep putting effort, personality, and creativity into it · that's exactly what Mile Hi needs. The earlier coaching notes (mic distance, captions, IG collaborator) still apply too · scroll down to refresh anytime. Thank you guys so much! If you have any questions, you have my number and Tricia's too. 💛",
       "images": []
@@ -724,9 +1847,21 @@
       "creatorId": null,
       "intro": "Hey guys! 💛 I'm reviewing the videos and I just wanted to say great job. I can really see the progress, the effort, and the creativity you're putting in. Thank you for paying attention to the notes, it really shows. Also, what are you guys thinking about the page? Are you watching what's being posted? I'd love to know what you think.",
       "rules": [
-        {"n": "01", "title": "🎤 mic distance · four fingers off your mouth", "body": "When you're holding the mic, keep about four fingers of space between the mic and your mouth. The audio comes out cleaner and way easier to understand on playback. Too close and it muffles, too far and it loses you."},
-        {"n": "02", "title": "✍️ captions · white text + black outline", "body": "Saw most of you nailing this last round, keep it going. A couple of you had only white or only black, which is totally okay while we're learning, but let's lock the format in moving forward: white letters with a black outline / stroke. Same every video so the feed reads as one squad."},
-        {"n": "03", "title": "🤝 IG · tag mile hi as a collaborator", "body": "When you post your Mile Hi content on Instagram, don't just @ the account · use the COLLABORATOR option. When you upload your post, tap Tag People, scroll down and tap Invite Collaborator, then add @milehicitypickleball. Once Tricia approves on her end, your post shows on YOUR feed AND on Mile Hi's feed at the same time. Same post, double the reach, zero extra work. This is how we grow both accounts together."}
+        {
+          "n": "01",
+          "title": "🎤 mic distance · four fingers off your mouth",
+          "body": "When you're holding the mic, keep about four fingers of space between the mic and your mouth. The audio comes out cleaner and way easier to understand on playback. Too close and it muffles, too far and it loses you."
+        },
+        {
+          "n": "02",
+          "title": "✍️ captions · white text + black outline",
+          "body": "Saw most of you nailing this last round, keep it going. A couple of you had only white or only black, which is totally okay while we're learning, but let's lock the format in moving forward: white letters with a black outline / stroke. Same every video so the feed reads as one squad."
+        },
+        {
+          "n": "03",
+          "title": "🤝 IG · tag mile hi as a collaborator",
+          "body": "When you post your Mile Hi content on Instagram, don't just @ the account · use the COLLABORATOR option. When you upload your post, tap Tag People, scroll down and tap Invite Collaborator, then add @milehicitypickleball. Once Tricia approves on her end, your post shows on YOUR feed AND on Mile Hi's feed at the same time. Same post, double the reach, zero extra work. This is how we grow both accounts together."
+        }
       ],
       "outro": "Besides that, I'm really happy with what I'm seeing. Keep putting effort, personality, and creativity into it. That's exactly what Mile Hi needs. Thank you guys so much! If you have any questions, you have my number and Tricia's too. 💛",
       "images": []
@@ -739,27 +1874,99 @@
       "creatorId": null,
       "intro": "Good job, squad! Videos are looking strong this week. Real love for the music sync on the edits, the storytelling about coming into Mile Hi (showing the doors, the desk, the courts), and the focus on what the venue actually feels like. That's the squad voice landing. A few small brand things to lock in across all 9 of you so the grid feels like ONE roster instead of nine different accounts. These aren't call-outs · just patterns I noticed this week that we can all level up on.",
       "rules": [
-        {"n": "01", "title": "captions · same look every time", "body": "When everyone uses a different font, the feed looks off. Let's all use white text with a black outline so the squad reads as one team. The full recipe lives in section 07 'before you post' at the bottom of this portal. Peek at it before you edit."},
-        {"n": "02", "title": "pov format · keep it the same", "body": "Always go with 'mile hi : POV' · logo, then colon, then POV in all caps. Same format every video. Makes us instantly recognizable when someone scrolls past."},
-        {"n": "03", "title": "caption position · center it", "body": "Drop your caption right in the middle. If you can't center, nudge it just above the middle. The bottom of the screen is where the TikTok UI sits, so text down there gets covered up and nobody reads it."},
-        {"n": "04", "title": "always have a caption", "body": "Every video gets text on screen. Yes, even the dance ones (especially the dance ones). The caption is what makes you searchable AND what holds viewers who aren't already into pickleball."},
-        {"n": "05", "title": "use the mile hi joola paddle", "body": "Grab a Mile Hi JOOLA paddle before you film. Your own paddle, a Monarch, a friend's, those don't read as Mile Hi when someone scrolls past. The brand paddle IS the brand signal."},
-        {"n": "06", "title": "keep it in color", "body": "Mile Hi is bright. The court is orange and navy, the vibe is energy. Please skip black-and-white filters and moody desaturation. Color always."},
-        {"n": "07", "title": "music · keep the energy up", "body": "Mile Hi is energy + community, so default to songs that lift the room. Exception · if a trend card at the top of the portal specifically calls for a slower or moody song (it'll happen sometimes), that's fine, follow the trend. Otherwise, if a song makes YOU feel sluggish, it'll make your viewer scroll."},
-        {"n": "08", "title": "follow the trend cards at the top", "body": "Sometimes a trend will feel a little weird and that's okay. We pick them on purpose · they're part of our strategy and the data shows what's going to work this week. Trust the cards even when they don't make sense in the moment."}
+        {
+          "n": "01",
+          "title": "captions · same look every time",
+          "body": "When everyone uses a different font, the feed looks off. Let's all use white text with a black outline so the squad reads as one team. The full recipe lives in section 07 'before you post' at the bottom of this portal. Peek at it before you edit."
+        },
+        {
+          "n": "02",
+          "title": "pov format · keep it the same",
+          "body": "Always go with 'mile hi : POV' · logo, then colon, then POV in all caps. Same format every video. Makes us instantly recognizable when someone scrolls past."
+        },
+        {
+          "n": "03",
+          "title": "caption position · center it",
+          "body": "Drop your caption right in the middle. If you can't center, nudge it just above the middle. The bottom of the screen is where the TikTok UI sits, so text down there gets covered up and nobody reads it."
+        },
+        {
+          "n": "04",
+          "title": "always have a caption",
+          "body": "Every video gets text on screen. Yes, even the dance ones (especially the dance ones). The caption is what makes you searchable AND what holds viewers who aren't already into pickleball."
+        },
+        {
+          "n": "05",
+          "title": "use the mile hi joola paddle",
+          "body": "Grab a Mile Hi JOOLA paddle before you film. Your own paddle, a Monarch, a friend's, those don't read as Mile Hi when someone scrolls past. The brand paddle IS the brand signal."
+        },
+        {
+          "n": "06",
+          "title": "keep it in color",
+          "body": "Mile Hi is bright. The court is orange and navy, the vibe is energy. Please skip black-and-white filters and moody desaturation. Color always."
+        },
+        {
+          "n": "07",
+          "title": "music · keep the energy up",
+          "body": "Mile Hi is energy + community, so default to songs that lift the room. Exception · if a trend card at the top of the portal specifically calls for a slower or moody song (it'll happen sometimes), that's fine, follow the trend. Otherwise, if a song makes YOU feel sluggish, it'll make your viewer scroll."
+        },
+        {
+          "n": "08",
+          "title": "follow the trend cards at the top",
+          "body": "Sometimes a trend will feel a little weird and that's okay. We pick them on purpose · they're part of our strategy and the data shows what's going to work this week. Trust the cards even when they don't make sense in the moment."
+        }
       ],
       "outro": "For everyone just starting · you're doing GREAT. These are small tweaks, not rewrites. Pick the 2 easiest for you and lock them in this week. The squad that iterates wins.",
       "images": [
-        {"src": "assets/feedback/wk24-01-wrong-paddle.png", "label": "image 1", "caption": "Wrong paddle (Monarch). Use the Mile Hi JOOLA paddle. The brand paddle IS the signal on the FYP."},
-        {"src": "assets/feedback/wk24-02-caption-bottom.png", "label": "image 2", "caption": "Caption parked at the bottom. Pull it to center or slightly above. Nobody reads the lower third."},
-        {"src": "assets/feedback/wk24-03-caption-blends-in.png", "label": "image 3", "caption": "Caption blends into the background. Switch to white text with a black outline so it pops on any shot."},
-        {"src": "assets/feedback/wk24-04-no-caption.png", "label": "image 4", "caption": "Story shot with no caption. Every clip needs text on screen, even the establishing ones. Tell the viewer what they're looking at in 2 seconds."},
-        {"src": "assets/feedback/wk24-05-dance-no-paddles-mirrored.png", "label": "image 5", "caption": "Dance shot with no paddles in hand AND the logo on the wall is mirrored (filmed front-facing without flipping back). Keep paddles in the frame on dance trends, and un-mirror your front-camera clips."},
-        {"src": "assets/feedback/wk24-06-pov-format-off.png", "label": "image 6", "caption": "POV format is off. Use 'mile hi : POV' (logo, then colon, then POV in all caps). Lock this format every time."},
-        {"src": "assets/feedback/wk24-07-no-black-and-white.png", "label": "image 7", "caption": "Black-and-white / desaturated filter. Mile Hi is color + court + energy. No grayscale, no moody."},
-        {"src": "assets/feedback/wk24-08-pov-format-off-2.png", "label": "image 8", "caption": "POV without the colon + the logo prefix. Same fix as image 6 · 'mile hi : POV' is the format."},
-        {"src": "assets/feedback/wk24-09-caption-font-off.png", "label": "image 9", "caption": "Caption font doesn't match the squad recipe. Quicksand Bold lowercase + Anton caps for the punch word. Same across everyone, every video."},
-        {"src": "assets/feedback/wk24-10-caption-bottom-overlap.png", "label": "image 10", "caption": "Caption at the bottom AND overlapping the orange court line. Hard to read. Center the text or push it slightly above middle."}
+        {
+          "src": "assets/feedback/wk24-01-wrong-paddle.png",
+          "label": "image 1",
+          "caption": "Wrong paddle (Monarch). Use the Mile Hi JOOLA paddle. The brand paddle IS the signal on the FYP."
+        },
+        {
+          "src": "assets/feedback/wk24-02-caption-bottom.png",
+          "label": "image 2",
+          "caption": "Caption parked at the bottom. Pull it to center or slightly above. Nobody reads the lower third."
+        },
+        {
+          "src": "assets/feedback/wk24-03-caption-blends-in.png",
+          "label": "image 3",
+          "caption": "Caption blends into the background. Switch to white text with a black outline so it pops on any shot."
+        },
+        {
+          "src": "assets/feedback/wk24-04-no-caption.png",
+          "label": "image 4",
+          "caption": "Story shot with no caption. Every clip needs text on screen, even the establishing ones. Tell the viewer what they're looking at in 2 seconds."
+        },
+        {
+          "src": "assets/feedback/wk24-05-dance-no-paddles-mirrored.png",
+          "label": "image 5",
+          "caption": "Dance shot with no paddles in hand AND the logo on the wall is mirrored (filmed front-facing without flipping back). Keep paddles in the frame on dance trends, and un-mirror your front-camera clips."
+        },
+        {
+          "src": "assets/feedback/wk24-06-pov-format-off.png",
+          "label": "image 6",
+          "caption": "POV format is off. Use 'mile hi : POV' (logo, then colon, then POV in all caps). Lock this format every time."
+        },
+        {
+          "src": "assets/feedback/wk24-07-no-black-and-white.png",
+          "label": "image 7",
+          "caption": "Black-and-white / desaturated filter. Mile Hi is color + court + energy. No grayscale, no moody."
+        },
+        {
+          "src": "assets/feedback/wk24-08-pov-format-off-2.png",
+          "label": "image 8",
+          "caption": "POV without the colon + the logo prefix. Same fix as image 6 · 'mile hi : POV' is the format."
+        },
+        {
+          "src": "assets/feedback/wk24-09-caption-font-off.png",
+          "label": "image 9",
+          "caption": "Caption font doesn't match the squad recipe. Quicksand Bold lowercase + Anton caps for the punch word. Same across everyone, every video."
+        },
+        {
+          "src": "assets/feedback/wk24-10-caption-bottom-overlap.png",
+          "label": "image 10",
+          "caption": "Caption at the bottom AND overlapping the orange court line. Hard to read. Center the text or push it slightly above middle."
+        }
       ]
     },
     {
@@ -780,18 +1987,18 @@
     }
   ],
   "weeklyReport": {
-    "weekOf": "Dec 14 · Dec 20",
-    "generatedAt": "2026-12-14T13:06:00Z",
-    "summary": "No TikTok performance data was logged for Dec 7 to Dec 13. Drive production holds at 111 edited clips across the squad, flat from last week. Four new trends for Dec 14 to Dec 20 use the Housewife sound reveal, the Winter Arc lockdown format, a picklemaxing transformation, and a lighthearted social-proof community hook.",
+    "weekOf": "Dec 21 · Dec 27",
+    "generatedAt": "2026-12-21T13:06:00Z",
+    "summary": "No TikTok performance data was logged for Dec 14 to Dec 20. Drive production holds at 111 edited clips, flat again. Four new trends for Dec 21 to Dec 27 use the My Moon My Man photo swipe, a holiday Jingle Bell Rock remix, a beginner tips list with Coach Jill, and a calm 'how life sounds' format.",
     "topVideo": null,
     "topCreator": {
       "name": "The squad",
-      "reason": "No TikTok performance data for Dec 7 to Dec 13. Drive production holds at 111 edited clips total, flat week over week."
+      "reason": "No TikTok performance data for Dec 14 to Dec 20. Drive production holds at 111 edited clips total, flat week over week."
     },
     "watchOuts": [
       "Two creators still have zero clips in their EDITED Drive folder. If that is you, one edit before Sunday gets you on the board for the week.",
-      "No TikTok posts have been logged to the site for five weeks running. If you posted this week, ping Tricia with the link so your video shows up in the squad tracker.",
-      "Drive production was flat this week with no new clips added. If that is you, one new edited clip in your folder before Sunday is the target."
+      "No TikTok posts have been logged to the site for six weeks running. If you posted this week, ping Tricia with the link so your video shows up in the squad tracker.",
+      "Two of this week's trends use slower, softer songs on purpose. If you are used to hype edits, that is okay, the calm mood is the point of those formats."
     ],
     "production": "111 edited videos across the squad, flat from last week. Top of production at 26 clips, two creators at zero."
   }
